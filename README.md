@@ -125,12 +125,12 @@ A sleek, interactive digital space showcasing developer journey, featured projec
 ## 📊 GitHub Performance
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=NB-CSE&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&bg_color=0D1117&title_color=00D9FF&icon_color=7B2FF7" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NB-CSE&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF" />
+  <img width="49%" src="https://github-readme-stats-fast.vercel.app/api?username=NB-CSE&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&bg_color=0D1117&title_color=00D9FF&icon_color=7B2FF7" />
+  <img width="49%" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=NB-CSE&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF" />
 </p>
 
 <p align="center">
-  <img width="75%" src="https://github-readme-streak-stats.herokuapp.com/?user=NB-CSE&theme=tokyonight&hide_border=true&background=0D1117&ring=00D9FF&fire=7B2FF7&currStreakLabel=00D9FF" />
+  <img width="75%" src="https://streak-stats.demolab.com/?user=NB-CSE&theme=tokyonight&hide_border=true&background=0D1117&ring=00D9FF&fire=7B2FF7&currStreakLabel=00D9FF" />
 </p>
 
 ---
