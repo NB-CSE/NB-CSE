@@ -149,7 +149,7 @@ A sleek, interactive digital space showcasing developer journey, featured projec
   <a href="https://github.com/NB-CSE">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
-  <a href="https://www.linkedin.com/in/naresh-b25269381">
+  <a href="https://www.linkedin.com/in/naresh-behra-b25269381">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="mailto:nareshbehra911@gmail.com">
